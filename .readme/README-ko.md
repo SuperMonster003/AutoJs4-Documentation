@@ -23,7 +23,7 @@
 
 본문은 과거 문서 커밋 [0daee2a](https://github.com/GitCourser/AutoJs-Docs-original/tree/0daee2a17c54f531af33b7f98394508bc727b6d9)와 [AutoJs4에 보존된 원본 소스](https://github.com/SuperMonster003/AutoJs4/tree/8de11699b608be1c1f49f0f10e2e2826f8c77978/autojs/src/main)를 기준으로 검증합니다. 원본 저장소에 접근할 수 없어 과거 문서 링크는 원본 커밋을 보존한 미러를 사용합니다. 추가된 Canvas/UI 인터페이스는 원본 소스로 확인했으며 Pro 인터페이스, `$`를 사용하는 Pro 모듈 별칭 예제, 적용되지 않는 Node.js `util` 참조는 제거되었습니다.
 
-[AutoJs4 앱 저장소](https://github.com/SuperMonster003/AutoJs4) / [문서 문제 보고](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
+[AutoJs4 앱 저장소](https://github.com/SuperMonster003/AutoJs4) / [문서 문제 기록](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
 
 ## 문서 읽기
 
@@ -35,13 +35,13 @@
 
 ## 관련 프로젝트
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4)는 [AutoJs6](http://project.autojs6.com)의 동작 기준입니다. 일부 특정 예외를 제외하면 AutoJs4에서 정상 실행되는 스크립트는 AutoJs6에서도 완전히 동일한 효과와 결과를 내야 합니다.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4)는 [AutoJs6](https://github.com/SuperMonster003/AutoJs6)의 동작 기준입니다. 일부 특정 예외를 제외하면 AutoJs4에서 정상 실행되는 스크립트는 AutoJs6에서도 완전히 동일한 효과와 결과를 내야 합니다.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation)은 Auto.js `4.1.0` 오픈 소스 버전에 적용되는 문서를 보존하며 [AutoJs6-Documentation](http://docs-project.autojs6.com)의 참조 기준입니다. 앱 버전 `4.1.1 Alpha2`와 문서 버전 `4.1.0`은 서로 다른 표기입니다.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation)은 Auto.js `4.1.0` 오픈 소스 버전에 적용되는 문서를 보존하며 [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation)의 참조 기준입니다. 앱 버전 `4.1.1 Alpha2`와 문서 버전 `4.1.0`은 서로 다른 표기입니다.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime)은 Git submodule로 AutoJs4 엔진 모듈 `autojs`, `common`, `automator`를 포함하고 별도 프로세스에서 스크립트를 실행합니다. AutoJs6 파일 관리자의 "AutoJs4로 실행"을 통해 AutoJs4를 따로 설치하지 않고 결과를 비교할 수 있습니다.
 
-[AutoJs6](http://project.autojs6.com)는 Auto.js의 개발을 이어가는 프로젝트입니다. [AutoJs6-Documentation](http://docs-project.autojs6.com)은 [온라인 문서](https://docs.autojs6.com)와 오프라인 문서 플러그인에 공통 콘텐츠 소스를 제공합니다.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6)는 Auto.js의 개발을 이어가는 프로젝트입니다. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation)은 [온라인 문서](https://supermonster003.github.io/AutoJs6-Documentation)와 오프라인 문서 플러그인에 공통 콘텐츠 소스를 제공합니다.
 
 ## 변경 기록
 

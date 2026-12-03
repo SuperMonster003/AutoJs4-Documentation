@@ -23,7 +23,7 @@
 
 正文核對依據為原文檔歷史提交 [0daee2a](https://github.com/GitCourser/AutoJs-Docs-original/tree/0daee2a17c54f531af33b7f98394508bc727b6d9) 和 [AutoJs4 保存的原版源碼](https://github.com/SuperMonster003/AutoJs4/tree/8de11699b608be1c1f49f0f10e2e2826f8c77978/autojs/src/main). 原倉庫已無法存取, 歷史文檔連結指向保留原提交的鏡像. 補充的 Canvas/UI 介面已按原版源碼核實; Pro 介面, 帶 `$` 的 Pro 模組別名範例及不適用的 Node.js `util` 參考內容已清理.
 
-[AutoJs4 應用倉庫](https://github.com/SuperMonster003/AutoJs4) / [文檔問題回報](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
+[AutoJs4 應用倉庫](https://github.com/SuperMonster003/AutoJs4) / [文檔問題記錄](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
 
 ## 閱讀文檔
 
@@ -35,13 +35,13 @@
 
 ## 關聯項目
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) 是 [AutoJs6](http://project.autojs6.com) 的行為基準: 除少數特定情況外, 在 AutoJs4 正常運行的腳本, 在 AutoJs6 上也應具有完全一致的效果與結果.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) 是 [AutoJs6](https://github.com/SuperMonster003/AutoJs6) 的行為基準: 除少數特定情況外, 在 AutoJs4 正常運行的腳本, 在 AutoJs6 上也應具有完全一致的效果與結果.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) 保留 Auto.js `4.1.0` 開源版文檔的適用內容, 是 [AutoJs6-Documentation](http://docs-project.autojs6.com) 的參考基準. 應用的 `4.1.1 Alpha2` 與文檔的 `4.1.0` 是不同的版本標記.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) 保留 Auto.js `4.1.0` 開源版文檔的適用內容, 是 [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) 的參考基準. 應用的 `4.1.1 Alpha2` 與文檔的 `4.1.0` 是不同的版本標記.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) 透過 Git submodule 內嵌 AutoJs4 的 `autojs`, `common`, `automator` 引擎模組, 在獨立進程中運行腳本. AutoJs6 檔案管理器的 "使用 AutoJs4 運行" 可用於對照結果, 無需另外安裝 AutoJs4.
 
-[AutoJs6](http://project.autojs6.com) 是 Auto.js 的後續開發項目. [AutoJs6-Documentation](http://docs-project.autojs6.com) 為其 [線上文檔](https://docs.autojs6.com) 與離線文檔插件提供共同的內容源.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6) 是 Auto.js 的後續開發項目. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) 為其 [線上文檔](https://supermonster003.github.io/AutoJs6-Documentation) 與離線文檔插件提供共同的內容源.
 
 ## 更新日誌
 

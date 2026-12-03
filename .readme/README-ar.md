@@ -23,7 +23,7 @@
 
 يراجع المحتوى بالرجوع إلى التزام الوثائق التاريخي [0daee2a](https://github.com/GitCourser/AutoJs-Docs-original/tree/0daee2a17c54f531af33b7f98394508bc727b6d9) و [الشفرة الأصلية المحفوظة في AutoJs4](https://github.com/SuperMonster003/AutoJs4/tree/8de11699b608be1c1f49f0f10e2e2826f8c77978/autojs/src/main). المستودع الأصلي غير متاح, لذلك يستخدم الرابط التاريخي مرآة تحفظ الالتزام الأصلي. تم التحقق من واجهات Canvas/UI الإضافية بالرجوع إلى الشفرة الأصلية; وأزيلت واجهات Pro وأمثلة أسماء وحداته البديلة التي تستخدم `$` ومراجع Node.js `util` غير المنطبقة.
 
-[مستودع تطبيق AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [الإبلاغ عن مشكلة في الوثائق](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
+[مستودع تطبيق AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [سجل مشاكل الوثائق](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
 
 ## قراءة الوثائق
 
@@ -35,13 +35,13 @@
 
 ## المشاريع ذات الصلة
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) هو المرجع السلوكي لـ [AutoJs6](http://project.autojs6.com): باستثناء حالات محددة قليلة, ينبغي أن تعطي البرامج النصية التي تعمل بشكل صحيح في AutoJs4 التأثيرات والنتائج نفسها تماما في AutoJs6.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) هو المرجع السلوكي لـ [AutoJs6](https://github.com/SuperMonster003/AutoJs6): باستثناء حالات محددة قليلة, ينبغي أن تعطي البرامج النصية التي تعمل بشكل صحيح في AutoJs4 التأثيرات والنتائج نفسها تماما في AutoJs6.
 
-يحفظ [AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) المحتوى المناسب لوثائق الإصدار المفتوح المصدر Auto.js `4.1.0`, ويعد مرجعا لـ [AutoJs6-Documentation](http://docs-project.autojs6.com). إصدار التطبيق `4.1.1 Alpha2` وإصدار الوثائق `4.1.0` تسميتان مختلفتان.
+يحفظ [AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) المحتوى المناسب لوثائق الإصدار المفتوح المصدر Auto.js `4.1.0`, ويعد مرجعا لـ [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation). إصدار التطبيق `4.1.1 Alpha2` وإصدار الوثائق `4.1.0` تسميتان مختلفتان.
 
 يتضمن [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) وحدات محرك AutoJs4 وهي `autojs` و `common` و `automator` عبر وحدة Git فرعية, ويشغل البرامج النصية في عملية مستقلة. يتيح خيار "التشغيل باستخدام AutoJs4" في مدير ملفات AutoJs6 مقارنة النتائج دون تثبيت AutoJs4 بشكل منفصل.
 
-يواصل [AutoJs6](http://project.autojs6.com) تطوير Auto.js. يوفر [AutoJs6-Documentation](http://docs-project.autojs6.com) المصدر المشترك للمحتوى في [الوثائق عبر الإنترنت](https://docs.autojs6.com) وإضافة الوثائق دون اتصال.
+يواصل [AutoJs6](https://github.com/SuperMonster003/AutoJs6) تطوير Auto.js. يوفر [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) المصدر المشترك للمحتوى في [الوثائق عبر الإنترنت](https://supermonster003.github.io/AutoJs6-Documentation) وإضافة الوثائق دون اتصال.
 
 ## سجل التغييرات
 

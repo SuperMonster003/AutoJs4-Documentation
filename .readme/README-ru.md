@@ -23,7 +23,7 @@
 
 Содержимое сверяется с историческим коммитом документации [0daee2a](https://github.com/GitCourser/AutoJs-Docs-original/tree/0daee2a17c54f531af33b7f98394508bc727b6d9) и [исходным кодом, сохраненным в AutoJs4](https://github.com/SuperMonster003/AutoJs4/tree/8de11699b608be1c1f49f0f10e2e2826f8c77978/autojs/src/main). Исходный репозиторий недоступен, поэтому историческая ссылка ведет на зеркало с исходным коммитом. Дополнительные интерфейсы Canvas/UI проверены по исходному коду; интерфейсы Pro, примеры псевдонимов модулей Pro с `$` и неприменимые материалы Node.js `util` удалены.
 
-[Репозиторий приложения AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [Сообщить об ошибке документации](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
+[Репозиторий приложения AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [История сообщений об ошибках документации](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
 
 ## Чтение документации
 
@@ -35,13 +35,13 @@
 
 ## Связанные проекты
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) служит эталоном поведения для [AutoJs6](http://project.autojs6.com): за небольшим числом особых исключений скрипты, правильно работающие в AutoJs4, должны давать точно такие же эффекты и результаты в AutoJs6.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) служит эталоном поведения для [AutoJs6](https://github.com/SuperMonster003/AutoJs6): за небольшим числом особых исключений скрипты, правильно работающие в AutoJs4, должны давать точно такие же эффекты и результаты в AutoJs6.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) сохраняет применимое содержимое документации открытой версии Auto.js `4.1.0` и служит ориентиром для [AutoJs6-Documentation](http://docs-project.autojs6.com). Версия приложения `4.1.1 Alpha2` и версия документации `4.1.0` имеют разные обозначения.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) сохраняет применимое содержимое документации открытой версии Auto.js `4.1.0` и служит ориентиром для [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation). Версия приложения `4.1.1 Alpha2` и версия документации `4.1.0` имеют разные обозначения.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) включает модули движка AutoJs4 `autojs`, `common` и `automator` через подмодуль Git и запускает скрипты в отдельном процессе. Команда "Запустить с AutoJs4" в файловом менеджере AutoJs6 позволяет сравнивать результаты без отдельной установки AutoJs4.
 
-[AutoJs6](http://project.autojs6.com) продолжает развитие Auto.js. [AutoJs6-Documentation](http://docs-project.autojs6.com) предоставляет общий источник материалов для [онлайн-документации](https://docs.autojs6.com) и плагина автономной документации.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6) продолжает развитие Auto.js. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) предоставляет общий источник материалов для [онлайн-документации](https://supermonster003.github.io/AutoJs6-Documentation) и плагина автономной документации.
 
 ## Журнал изменений
 

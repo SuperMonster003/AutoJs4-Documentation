@@ -23,7 +23,7 @@ La structure et le contenu applicable de la documentation libre sont conservés,
 
 Le contenu est vérifié à partir du commit documentaire historique [0daee2a](https://github.com/GitCourser/AutoJs-Docs-original/tree/0daee2a17c54f531af33b7f98394508bc727b6d9) et du [code source original conservé par AutoJs4](https://github.com/SuperMonster003/AutoJs4/tree/8de11699b608be1c1f49f0f10e2e2826f8c77978/autojs/src/main). Le dépôt original étant inaccessible, le lien historique utilise un miroir conservant le commit original. Les interfaces Canvas/UI ajoutées ont été vérifiées dans le code original; les interfaces Pro, les exemples d'alias de modules Pro utilisant `$` et les références Node.js `util` non applicables ont été supprimés.
 
-[Dépôt de l'application AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [Signaler un problème documentaire](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
+[Dépôt de l'application AutoJs4](https://github.com/SuperMonster003/AutoJs4) / [Historique des signalements sur la documentation](https://github.com/SuperMonster003/AutoJs4-Documentation/issues).
 
 ## Lire la documentation
 
@@ -35,13 +35,13 @@ La [présentation originale du dépôt AutoJs-Docs](https://github.com/SuperMons
 
 ## Projets associés
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) sert de référence comportementale à [AutoJs6](http://project.autojs6.com): sauf quelques cas particuliers, les scripts fonctionnant correctement dans AutoJs4 doivent produire exactement les mêmes effets et résultats dans AutoJs6.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) sert de référence comportementale à [AutoJs6](https://github.com/SuperMonster003/AutoJs6): sauf quelques cas particuliers, les scripts fonctionnant correctement dans AutoJs4 doivent produire exactement les mêmes effets et résultats dans AutoJs6.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) conserve le contenu applicable de la documentation libre d'Auto.js `4.1.0` et sert de référence à [AutoJs6-Documentation](http://docs-project.autojs6.com). La version de l'application `4.1.1 Alpha2` et celle de la documentation `4.1.0` sont deux désignations distinctes.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) conserve le contenu applicable de la documentation libre d'Auto.js `4.1.0` et sert de référence à [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation). La version de l'application `4.1.1 Alpha2` et celle de la documentation `4.1.0` sont deux désignations distinctes.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) intègre les modules du moteur AutoJs4 `autojs`, `common` et `automator` au moyen d'un sous-module Git et exécute les scripts dans un processus distinct. L'option "Exécuter avec AutoJs4" du gestionnaire de fichiers AutoJs6 permet de comparer les résultats sans installer AutoJs4 séparément.
 
-[AutoJs6](http://project.autojs6.com) poursuit le développement d'Auto.js. [AutoJs6-Documentation](http://docs-project.autojs6.com) fournit la source commune de sa [documentation en ligne](https://docs.autojs6.com) et de son plugin de documentation hors ligne.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6) poursuit le développement d'Auto.js. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) fournit la source commune de sa [documentation en ligne](https://supermonster003.github.io/AutoJs6-Documentation) et de son plugin de documentation hors ligne.
 
 ## Journal des modifications
 
